@@ -1,3 +1,4 @@
 ---
 title: Characters
 ---
+![[characters.png]]
