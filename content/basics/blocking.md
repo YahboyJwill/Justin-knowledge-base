@@ -5,7 +5,7 @@ title: Blocking
 
 The basics to blocking in Dragon Ball FighterZ (DBFZ) is to block any attacks that come towards your character. To block you must be holding back. Holding back is pressing the direction that your character's back is facing. So if your character is looking to the right of the screen, you must be holding the left direction to block. If you're facing the left side of the screen you will hold the right direction to block. There are some things that cannot be blocked and only two ways to block in DBFZ, neutral, or low. These will be explained below. 
 
-![[assets/blocking.png]]
+![[blocking-attack.png]]
 
 ## Types of Blocking 
 
