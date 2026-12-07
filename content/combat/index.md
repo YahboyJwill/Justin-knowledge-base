@@ -2,4 +2,4 @@
 title: " Combat"
 ---
 ## Related Categories
-Learning the [[basics/index|Basics]] will help new players understand the basic controls and moves before learning advance combat mechanics.
+Learning how [[combat/index|combat]] works in the game will help new players understand [[combat/index|attacks]] and [[combat/super-attacks|super attacks]] to gain a fighting advantage.
