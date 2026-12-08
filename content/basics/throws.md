@@ -7,7 +7,7 @@ Throws or command grabs are a high risk special move that allow for a character 
 
 ## Dragon rush
 
-Dragon rushes are a type of grab that can be performed by the entire roster in DBFZ. They are considered the least risky to perform since they start the beginning of a combo for the roster but should still only be used to keep your enemy guessing. 
+Dragon rushes are a type of grab that can be performed by the entire roster in DBFZ. They are considered the least risky to perform since they start or end a combo for the roster but should still only be used to keep your enemy guessing.
 
 ## Command Grabs
 
