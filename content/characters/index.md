@@ -5,11 +5,10 @@ title: Characters
 
 
 ## Basics Topics
-- [[basics/blocking|Blocking]]
-- [[basics/ki-blasts|Ki Blasts]]
-- [[basics/super-dash|Super Dash]]
-- [[basics/throws|Throws]]
-- [[basics/vanish|Vanish]]
+- [[switching-characters|Switching Characters]]
+- [[characters/assists|Assists]]
+- [[characters/character-types|Character Types]]
+- [[characters/team-selections|Teams]]
 
 ## Related Categories
-Learning the basic controls will help new fighters understand higher levels of play while engaging in [[combat/index|Combat]] with other players.
+Learning how the [[combat/index|Combat]] system works will allow players to use their [[team-selections|teams]] to be able to compete and deal damage against other players.
