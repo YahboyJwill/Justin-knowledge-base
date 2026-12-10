@@ -8,7 +8,7 @@ Ki blasts are typically a ranged attack that almost everyone has. It can be perf
 
 ## When to Shoot Ki Blast
 
-You should shoot a key blast at any time there is distance between you and the enemy to keep the pressure on them. You should also utilize ki blast as a [[combos|combo]] mechanic to help extend your combos or to keep the opponent guessing from your characters toolkit. A ki blasts are also great against any characters that are performing any [[basics/throws|throws]] since they are in a vulerable state.
+You should shoot a ki blast at any time there is distance between you and the enemy to keep the pressure on them. You should also utilize ki blast as a [[combos|combo]] mechanic to help extend your combos or to keep the opponent guessing from your characters toolkit. A ki blasts are also great against any characters that are performing any [[basics/throws|throws]] since they are in a vulerable state.
 
 ### Countering Ki Blasts
 
