@@ -10,4 +10,4 @@ date: 2026-12-10
 - [[basics/vanish|Vanish]]
 
 ## Related Categories
-Learning the basic controls will help new fighters understand higher levels of play while engaging in [[combat/index|Combat]] with other players.
+Learning the basic controls will help new fighters understand higher levels of [[techniques/index|index]] while engaging in [[combat/index|Combat]] with other players.
