@@ -1,5 +1,6 @@
 ---
 title: Vanish
+date: 2026-12-10
 ---
 # What is a Vanish?
 

@@ -1,5 +1,6 @@
 ---
 title: Dragon Ball FighterZ Knowledge Base
+date: 2026-12-10
 ---
 ## Dragon Ball FighterZ Knowledge Base
 

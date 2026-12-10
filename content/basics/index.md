@@ -1,5 +1,6 @@
 ---
 title: Basics
+date: 2026-12-10
 ---
 ## Basics Topics
 - [[basics/blocking|Blocking]]
