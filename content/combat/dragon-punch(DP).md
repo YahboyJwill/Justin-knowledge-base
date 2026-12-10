@@ -8,5 +8,6 @@ A Dragon Punch or "DP" is a rising uppercut move that has invisibility on the st
 ![[DP.png|275]]
 
 ### When should I use a DP?
-You should use a DP to surprise your opponent. This is usually more effective after a [[knock-downs|knock down]] because the opponent is usually trying to confuse you with some [[mix-ups]] while you're invulnerable on the ground. You **SHOULD NOT** spam this move consecutively since it is extremely unsafe on block or if you miss the attack. These attacks should only be used sparingly to keep your opponent guessing about what you will do next. 
+You should use a DP to surprise your opponent. This is usually more effective after a [[knock-downs|knock down]] because the opponent is usually trying to confuse you with some [[mix-ups]] while you're invulnerable on the ground. You **SHOULD NOT** spam this move consecutively since it is extremely unsafe on block or if you miss the attack. These attacks should only be used sparingly to keep your opponent guessing about what you will do next.
+
 

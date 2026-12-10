@@ -10,6 +10,8 @@ There are 4 basic types of attacks that each character can perform that change w
 - H or Heavy attack
 - S or Special attack
 
+![[attack notation.png|560]]
+
 Each attack can be performed at any time, but they all have different start up times. Lets dive deeper into them below.
 
 ### Light Attacks
