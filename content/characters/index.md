@@ -2,7 +2,7 @@
 title: Characters
 date: 2026-12-10
 ---
-![[characters.png]]
+![[characters screen.png]]
 
 
 ## Character Topics
