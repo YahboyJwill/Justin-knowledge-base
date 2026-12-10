@@ -6,7 +6,7 @@ date: 2026-12-10
 
 Ki blasts are typically a ranged attack that almost everyone has. It can be performed by pressing the "special button" or "S" which will shoot a projectile towards the enemy combatant. Ki blast typically don't do a ton of damage, but they are great for keeping space, or to hit the enemy from afar. All ki blast can be [[basics/blocking|blocked]] though
 
-## When to Shoot a Ki Blast
+## When to Shoot Ki Blast
 
 You should shoot a key blast at any time there is distance between you and the enemy to keep the pressure on them. You should also utilize ki blast as a [[combos|combo]] mechanic to help extend your combos or to keep the opponent guessing from your characters toolkit. A ki blasts are also great against any characters that are performing any [[basics/throws|throws]] since they are in a vulerable state.
 

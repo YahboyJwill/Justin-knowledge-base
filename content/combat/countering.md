@@ -9,6 +9,7 @@ Basic countering is to perform a move that is strongest against the opponents at
 Super attack counters can only be performed by two members of the cast, Cooler and Videl. These types of counters require 2 things in order to work correctly. 
 1. [[meter|Meter]] is the first thing needed to even perform these types of moves. Both of the character require three bars of meter in order to perform
 2. The second thing needed is any attack from the opponent to land on the character while the move is being performed. If the opponent hits the character while this move is active, it will immediately play a small cinematic that leads to massive damage with extremely limited options to get out of it. The counter startups are easy to see when its being used as seen below. 
+
 ![[Cooler_counter.png|300]]              ![[Videl.png|150]]
 
 ## Special move counters

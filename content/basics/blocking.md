@@ -23,4 +23,4 @@ You will want to block anytime the opponent is throwing an attack that is coming
 Additional information about blocking can be found below in this blocking guide! Its great and really dives deeper into blocking mechanics. 
 
 ![[assets/blocking-guide.pdf]]
-Source: [Dustloop Wiki](DBFZ - System Mechanics(https://www.dustloop.com/w/DBFZ/Mechanics?utm_source=chatgpt.com)) 
+Source: [Dustloop Wiki](DBFZ - System Mechanics(https://www.dustloop.com/w/DBFZ/Mechanics)) 
