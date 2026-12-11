@@ -11,4 +11,4 @@ date: 2026-12-10
 - https://dragonballfighterz.fandom.com/wiki/Team_Positions?file=Dbteam.png
 	- PNG used in [[team-selections]] 
 - https://ricedigital.co.uk/wp-content/uploads/2021/01/ki-1024x579.jpg
-	- PNG used in [[ki-blasts]]
+	- PNG used in [[ki-blasts]] 
