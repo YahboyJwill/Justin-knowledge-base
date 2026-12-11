@@ -16,6 +16,6 @@ A team is your three playable fighters that you pick before a match. You are req
 - Anchor
 	- This is final character of the team and is able to dominate the game by themselves. These characters can easily be played in any role, but usually have bad assist options when compared to the other roles. 
 
-You are not required to have one of each character in each slot. Its more beneficial to have three different characters, but not necessary as the game allows you to create whatever team you would like. Three anchors, three points, two mids plus a anchor, etc... Another thing is that each character isn't specifically the example role. Some can be hybrids that work in any slot. See the picture below for a better overview of the [[character-types]] for these roles. 
+You are not required to have one of each character in each slot. Its more beneficial to have three different characters, but not necessary as the game allows you to create whatever team you would like. Three anchors, three points, two mids plus a anchor, etc... Another thing is that each character isn't specifically the example role. Some can be hybrids that work in any slot. A [[tier-list]] has been created and can be used to see how the casts stands against each other. See the picture below for a better overview of the [[character-types]] for these roles. 
 
 ![[team selects.webp|500]] 
