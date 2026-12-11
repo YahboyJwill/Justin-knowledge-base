@@ -2,6 +2,7 @@
 title: Attacking
 date: 2026-12-10
 ---
+# *Attacks*
 ## Basic Attacks
 There are 4 basic types of attacks that each character can perform that change when utilizning any of the cardinal directions. This can also change when you use the 4 types in the air:
 

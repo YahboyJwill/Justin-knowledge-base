@@ -2,6 +2,7 @@
 title: Dragon Punch(DP)'s
 date: 2026-12-10
 ---
+# *Dragon Punch (DP)*
 ## What is a Dragon Punch? 
 A Dragon Punch or "DP" is a rising uppercut move that has invicibility on the start up of the performing character's [[attacking|attacks]]. Its usually used to power through opponents [[combos]] or [[super-attacks]] while taking no damage. They are great moves to be used for any scenario, but they are also one of the most unsafe moves when it is [[blocking|blocked]] or whiffed(missed). I would recommend only using this attack when you find a short window in the opponents combos. Not all of the cast has a DP to use, so it should be said to learn the [[character-specific-attacks|characters]] that have this equipped in their toolset so you're not caught by surprise.
 

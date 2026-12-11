@@ -2,7 +2,7 @@
 title: Meter
 date: 2026-12-10
 ---
-# Meter 
+# *Meter* 
 ## What is Meter?
 Meter is a fundamental resource for this game. Every character has it, uses it, and builds it the same. It must be noted that meter is finite. Meter has a max cap of 7 bars at any given momement, and once this cap is reached your character will stop building it until some of it is used. Meter is built when moving towards the opponent, attacking the opponent, and can also be refilled by ki charging.  
 
