@@ -4,7 +4,7 @@ date: 2026-12-10
 ---
 # *Character Types*
 
-## What are Characters
+## What are the Characters Types?
 
 Characters are the playable fighters that you can control in Dragon ball FighterZ. Each character is unique and has their own movesets and [[techniques/index|techniques]]. Even though all of the cast is unique, they all still fall into a certain category as shown below:
 
