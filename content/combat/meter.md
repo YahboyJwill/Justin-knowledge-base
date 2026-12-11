@@ -4,7 +4,7 @@ date: 2026-12-10
 ---
 # *Meter* 
 ## What is Meter?
-Meter is a fundamental resource for this game. Every character has it, uses it, and builds it the same. It must be noted that meter is finite. Meter has a max cap of 7 bars at any given momement, and once this cap is reached your character will stop building it until some of it is used. Meter is built when moving towards the opponent, attacking the opponent, and can also be refilled by ki charging.  
+Meter or ki gauge is a fundamental resource for this game. Every character has it, uses it, and builds it the same. It must be noted that meter is finite. Meter has a max cap of 7 bars at any given momement, and once this cap is reached your character will stop building it until some of it is used. Meter is built when moving towards the opponent, attacking the opponent, and can also be refilled by ki charging.  
 
 ## Why Do I Need Meter? 
 Every character relies on meter in order to empower their normal toolset. [[vanish|Vanishing]] requires one bar to perform, also [[super-attacks]] use either half a bar, or all seven bars for activation. Building bar is something everybody should be actively pursuing in order to gain sway over the match. 

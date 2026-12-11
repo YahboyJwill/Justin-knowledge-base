@@ -23,7 +23,8 @@ You will want to block anytime the opponent is throwing an attack that is coming
 
 - If the opponent is in the air coming towards you with a attack, immediately  stand and hold back so that you do not take any damage. 
 - Blocking does not allow for you take any physical damage. [[basics/ki-blasts|Ki blasts]] and super attacks will deal chip damage on block, but will not kill you if your health is low.
-- If you're ever unsure of what to do, its ALWAYS beneficial to hold back for surprise attacks from the enemy. 
+
+> If you're ever unsure of what to do, its ALWAYS beneficial to hold back to block any surprise attacks from the enemy. 
 ##### Online Blocking Guide
 Additional information about blocking can be found below in this blocking guide! It's great and really dives deeper into blocking mechanics. 
 
