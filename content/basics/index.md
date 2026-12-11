@@ -2,7 +2,7 @@
 title: Basics
 date: 2026-12-10
 ---
-## Basics Topics
+# Basics Topics
 - [[basics/blocking|Blocking]]
 - [[basics/ki-blasts|Ki Blasts]]
 - [[basics/super-dash|Super Dash]]

@@ -5,7 +5,7 @@ date: 2026-12-10
 ![[characters screen.png]]
 
 
-## Character Topics
+# Character Topics
 - [[switching-characters|Switching Characters]]
 - [[characters/assists|Assists]]
 - [[characters/character-types|Character Types]]
