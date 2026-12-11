@@ -12,5 +12,4 @@ Hey everyone! Welcome to my Dragon Ball FighterZ Knowledge Base! I love team fig
 - [[basics/index|Basics]]
 - [[characters/index|Characters]]
 - [[combat/index|Combat]]
-- [[techniques/index|Techniques]]
 - [[strategies/index|Strategies]]
