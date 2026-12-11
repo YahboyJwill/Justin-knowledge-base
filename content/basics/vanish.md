@@ -5,13 +5,13 @@ date: 2026-12-10
 # *Vanish*
 ## What is a Vanish?
 
-A vanish is a move typically performed by pressing M+H together. It costs one bar of meter, but this move allows you to teleport behind the opponent to either 
-1. Teleport out of a bad situtaion
-2. continue a combo for a little extra damage
+A vanish is a move typically performed by pressing M+H together (see [[attacking]] page for attack notation). It costs one bar of meter, but this move allows you to teleport behind the opponent to either 
+1. Teleport out of a bad situtation
+2. Continue a combo for a little extra damage
 
 ## Why should I vanish.
 
-You should incorporate vanishes into your basics fighting so that you have more option for whatever situation you end up calls for. Vanishing after a combo will allow for you to continue your combo to squeeze some extra damage out. Every confirmed hit counts so vanishing is a great way to turn the tides in your favor 
+You should incorporate vanishes into your [[strategies/index|strategies]] so that you have more options for whatever situation you end up in. Vanishing after a combo will allow for you to continue your combo to squeeze some extra damage out. Every confirmed hit counts so vanishing is a great way to turn the tides in your favor 
 
 ### How do i use a vanish defensively? 
 
