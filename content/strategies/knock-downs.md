@@ -15,6 +15,6 @@ A knock down is a state where the opponent is hit to the ground by either a air 
 
 A sliding knock down is the building block for the other two in a sense. A sliding knock down will occur usually after higher stringed [[combos]] that end with a heavy attack. 
 
-A hard sliding knock down is the same as the above knock down with even more delay to the opponents recovery. These usually occur more with enhanced [[super-attacks]] and command grabs and are a insane way to keep [[punishing]] the enemy team with. 
+A hard sliding knock down is the same as the above knock down with even more delay to the opponents recovery. These usually occur more with enhanced [[super-attacks]] and command grabs and are a insane way to keep punishing the enemy team with. 
 
 A knock out is different from the other three because it either means that you knocked the opponents character out for a different fighters. Or you took all the health points away from that fighter, causing a knock out where the opponent is down a fighter. 
