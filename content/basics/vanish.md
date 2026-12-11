@@ -2,7 +2,8 @@
 title: Vanish
 date: 2026-12-10
 ---
-# What is a Vanish?
+# *Vanish*
+## What is a Vanish?
 
 A vanish is a move typically performed by pressing M+H together. It costs one bar of meter, but this move allows you to teleport behind the opponent to either 
 1. Teleport out of a bad situtaion

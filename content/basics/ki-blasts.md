@@ -2,7 +2,9 @@
 title: Ki Blasts
 date: 2026-12-10
 ---
-# Ki Blasts
+# *Ki Blasts*
+
+## What are Ki Blasts?
 
 Ki blasts are typically a ranged attack that almost everyone has. It can be performed by pressing the "special button" or "S" which will shoot a projectile towards the enemy combatant. Ki blast typically don't do a ton of damage, but they are great for keeping space, or to hit the enemy from afar. All ki blast can be [[basics/blocking|blocked]] though
 

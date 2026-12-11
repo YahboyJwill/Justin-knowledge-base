@@ -4,6 +4,8 @@ date: 2026-12-10
 ---
 # Super dashing 
 
+## *What is superdashing*
+
 Super dashing is a fundamental move that allows for a character to do a super high speed dash (or jump if your Master Roshi) and close the gap between you and your opponent. Super dash is great against characters that are throwing low attacks, preparing to [[basics/throws|throw]] your, or shooting key blasts. All characters have a super dash that must be used wisely or else your character will be countered hard. 
 ## How do I counter a super dash?
 

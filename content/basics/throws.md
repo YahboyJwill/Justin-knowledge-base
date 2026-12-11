@@ -2,8 +2,9 @@
 title: Throws
 date: 2026-12-10
 ---
-# Throws
+# *Throws*
 
+## What are Throws?
 Throws or command grabs are a high risk special move that allow for a character to grab a [[basics/blocking|blocking]], or an unsuspecting opponent and deal big damage. They deal big damage because of how risky it is to perform it so its always a game of risk versus reward. Currently in the game there are two different types of grabs. Dragon Rushes, Command Grabs.
 
 ## Dragon rush
